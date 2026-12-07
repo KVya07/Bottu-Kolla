@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "KVya-SMP.aternos.me",
+    "port": 33134,
     "version": "",
     "try-creative": false
   },
